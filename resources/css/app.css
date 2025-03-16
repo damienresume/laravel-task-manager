@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Button Styles */
+.btn-collection {
+    background-color: #000000!important;
+    color: #ffffff!important;
+}
+
+.btn-collection:hover {
+    background-color: #333333!important;
+}
