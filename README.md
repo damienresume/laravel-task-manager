@@ -1,6 +1,9 @@
 # Laravel Task Manager
 
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> 80296d3cb24f6df716a8ede87f04a3961d356157
 
 
 ## Getting started
@@ -92,6 +95,7 @@ For open source projects, say how it is licensed.
 
 ## Project status
 If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+<<<<<<< HEAD
 =======
 A powerful, feature-rich task management application built with Laravel. Designed to help individuals and teams efficiently organize, track, and manage tasks with an intuitive interface and robust functionality.
 
@@ -344,3 +348,5 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
 >>>>>>> 6013909 (Initial commit: Add comprehensive README.md)
+=======
+>>>>>>> 80296d3cb24f6df716a8ede87f04a3961d356157
